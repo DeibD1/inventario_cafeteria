@@ -1,0 +1,14 @@
+{
+  "name": "cafeteria-pedidos",
+  "version": "1.0.0",
+  "description": "Backend de gestión de pedidos para una cafetería, construido con patrones de diseño (Singleton, Builder, Strategy y Observer).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
